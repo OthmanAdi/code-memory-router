@@ -43,6 +43,12 @@ Both must be installed and indexed. See [references/setup-guide.md](references/s
 
 ## Install
 
+**Universal (works with Claude Code, Cursor, Codex, Gemini CLI, and 40+ agents):**
+```bash
+npx skills add OthmanAdi/code-memory-router
+```
+
+**Claude Code only:**
 ```bash
 claude skills install github:OthmanAdi/code-memory-router
 ```
