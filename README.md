@@ -48,6 +48,8 @@ Both must be installed and indexed. See [references/setup-guide.md](references/s
 npx skills add OthmanAdi/code-memory-router
 ```
 
+Or from npm: `pi install npm:code-memory-router` ([package](https://www.npmjs.com/package/code-memory-router))
+
 **Claude Code only:**
 ```bash
 claude skills install github:OthmanAdi/code-memory-router
